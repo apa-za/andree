@@ -1,0 +1,7 @@
+/Users/alumnos/Development/2520/1ASI0730/7454/PC2/Codigo/EB7452u202316353/SoundWave.Platform.u202316353/obj/Debug/net9.0/SoundWave.Platform.u202316353.csproj.AssemblyReference.cache
+/Users/alumnos/Development/2520/1ASI0730/7454/PC2/Codigo/EB7452u202316353/SoundWave.Platform.u202316353/obj/Debug/net9.0/SoundWave.Platform.u202316353.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alumnos/Development/2520/1ASI0730/7454/PC2/Codigo/EB7452u202316353/SoundWave.Platform.u202316353/obj/Debug/net9.0/SoundWave.Platform.u202316353.AssemblyInfoInputs.cache
+/Users/alumnos/Development/2520/1ASI0730/7454/PC2/Codigo/EB7452u202316353/SoundWave.Platform.u202316353/obj/Debug/net9.0/SoundWave.Platform.u202316353.AssemblyInfo.cs
+/Users/alumnos/Development/2520/1ASI0730/7454/PC2/Codigo/EB7452u202316353/SoundWave.Platform.u202316353/obj/Debug/net9.0/SoundWave.Platform.u202316353.csproj.CoreCompileInputs.cache
+/Users/alumnos/Development/2520/1ASI0730/7454/PC2/Codigo/EB7452u202316353/SoundWave.Platform.u202316353/obj/Debug/net9.0/SoundWave.Platform.u202316353.MvcApplicationPartsAssemblyInfo.cs
+/Users/alumnos/Development/2520/1ASI0730/7454/PC2/Codigo/EB7452u202316353/SoundWave.Platform.u202316353/obj/Debug/net9.0/SoundWave.Platform.u202316353.MvcApplicationPartsAssemblyInfo.cache
